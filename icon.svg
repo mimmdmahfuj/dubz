@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="DUBZ Portal">
+  <rect width="512" height="512" rx="96" fill="#0a6b4c"/>
+  <!-- Outer hexagon -->
+  <path d="M256 80 L432 182 V330 L256 432 L80 330 V182 Z" fill="none" stroke="#e8c878" stroke-width="10"/>
+  <!-- Middle hexagon -->
+  <path d="M256 140 L368 206 V306 L256 372 L144 306 V206 Z" fill="none" stroke="#e8c878" stroke-width="6" opacity="0.75"/>
+  <!-- Inner filled hexagon -->
+  <path d="M256 180 L324 220 V300 L256 340 L188 300 V220 Z" fill="#c9a14a"/>
+  <!-- Center small hexagon/circle -->
+  <circle cx="256" cy="260" r="26" fill="#0a5c3f"/>
+  <!-- Decorative top dot -->
+  <circle cx="256" cy="120" r="6" fill="#e8c878" opacity="0.6"/>
+</svg>

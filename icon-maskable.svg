@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="DUBZ Portal">
+  <!-- Maskable: full-bleed background, content within 80% safe zone (center 410px) -->
+  <rect width="512" height="512" fill="#0a6b4c"/>
+  <!-- All content within safe zone (center 256, radius ~165) -->
+  <!-- Outer hexagon -->
+  <path d="M256 130 L396 211 V373 L256 454 L116 373 V211 Z" fill="none" stroke="#e8c878" stroke-width="8"/>
+  <!-- Middle hexagon -->
+  <path d="M256 175 L346 227 V331 L256 383 L166 331 V227 Z" fill="none" stroke="#e8c878" stroke-width="5" opacity="0.75"/>
+  <!-- Inner filled hexagon -->
+  <path d="M256 205 L316 240 V310 L256 345 L196 310 V240 Z" fill="#c9a14a"/>
+  <!-- Center circle -->
+  <circle cx="256" cy="275" r="20" fill="#0a5c3f"/>
+</svg>

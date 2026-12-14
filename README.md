@@ -1,53 +1,56 @@
 # দারুল উলুম বাইতুল জান্নাত — আজীবন সদস্য পোর্টাল
 
-> دار العلوم بيت الجنة · Lifelong Member Portal
+> دار العلوم بيت الجنة · PWA Portal
 
-গরিব ও অসহায় ছাত্রদের ইসলামী শিক্ষায় শিক্ষিত করে গড়ে তোলার জন্য একটি অনলাইন পোর্টাল।
-যারা বাৎসরিক অনুদান প্রদান করেন এবং আজীবন সদস্য হিসেবে দানের হাত বাড়ান, তাদের জন্য এই ওয়েবসাইট।
+## পোর্টাল সমূহ
 
-## পোর্টাল লিংক সমূহ
+| পোর্টাল | ব্যবহারকারী | কাজ | লিংক |
+| --- | --- | --- | --- |
+| কালেক্টর পোর্টাল | দায়িত্বশীল উস্তাদগণ | অনুদান গ্রহণ, কল দেওয়া, তথ্য অনুসন্ধান | `…/exec` |
+| অ্যাডমিন প্যানেল | প্রশাসকগণ | অনুদান এন্ট্রি, এপ্রুভ, এডিট, বাতিল, প্রশাসনিক কার্যক্রম | `…/exec?p=admin` |
+| দাতা প্যানেল | দাতাগণ | নিজের অনুদান ও তথ্য দেখা | `…/exec?p=donor` |
 
-ওয়েবসাইটে তিনটি প্রবেশদ্বার রয়েছে:
-
-| পোর্টাল | লিংক |
-| --- | --- |
-| মূল পোর্টাল | https://script.google.com/macros/s/AKfycbxHdoWsgdnuPOSZuEmODxhL8MPs0x1LO24WlRjmUdQXngnmjq0QNaJZpvhxe-Lr_FMu/exec |
-| অ্যাডমিন প্যানেল | https://script.google.com/macros/s/AKfycbxHdoWsgdnuPOSZuEmODxhL8MPs0x1LO24WlRjmUdQXngnmjq0QNaJZpvhxe-Lr_FMu/exec?p=admin |
-| দাতা প্যানেল | https://script.google.com/macros/s/AKfycbxHdoWsgdnuPOSZuEmODxhL8MPs0x1LO24WlRjmUdQXngnmjq0QNaJZpvhxe-Lr_FMu/exec?p=donor |
+> **গুরুত্বপূর্ণ:** অনুদান সরাসরি মাদ্রাসায় জমা দিতে হয়। অনলাইনে নিজে নিজে প্রদান করা যায় না।
 
 ## ফাইল কাঠামো
 
 ```
 .
-├── index.html      # মূল পোর্টাল ওয়েবসাইট (HTML + CSS + JS, এক ফাইলে)
-└── README.md       # এই ফাইল
+├── index.html              # পোর্টাল ওয়েবসাইট
+├── manifest.json           # PWA manifest
+├── sw.js                   # Service worker (offline cache)
+├── icon.svg                # PWA icon (vector)
+├── icon-maskable.svg       # PWA maskable icon
+└── README.md
 ```
 
-## GitHub Pages এ ওয়েবসাইট চালু করার নিয়ম
+## GitHub Pages চালু করা
 
-১. GitHub-এ `mimmdmahfuj/dubz` রিপোজিটরিতে প্রবেশ করুন।
-২. **Settings** → বাম পাশের মেনু থেকে **Pages** ক্লিক করুন।
-৩. **Build and deployment** → **Source** হিসেবে **Deploy from a branch** নির্বাচন করুন।
-৪. **Branch** হিসেবে `main` এবং ফোল্ডার হিসেবে `/ (root)` নির্বাচন করুন, তারপর **Save**।
-৫. ১–২ মিনিটের মধ্যে আপনার ওয়েবসাইট চালু হয়ে যাবে এই ঠিকানায়:
-
+১. `mimmdmahfuj/dubz` → **Settings** → **Pages**
+২. **Source**: `Deploy from a branch`
+৩. **Branch**: `main` / `/ (root)` → **Save**
+৪. কয়েক মিনিটে সাইট চালু:
    ```
    https://mimmdmahfuj.github.io/dubz/
    ```
 
+## PWA হিসেবে ইনস্টল
+
+ওয়েবসাইট খুললেই ব্রাউজারে "অ্যাপ ইনস্টল করুন" বোতাম দেখা যাবে (Android Chrome / Edge / Desktop)।
+iOS-এ: Share → **Add to Home Screen**।
+
+ইনস্টল হলে অ্যাপ আইকন হোম স্ক্রিনে যাবে, অফলাইনেও খুলবে, এবং স্ট্যান্ডঅ্যালোন মোডে চলবে।
+
 ## কাস্টমাইজেশন
 
-`index.html` ফাইলের নিচের অংশগুলো প্রয়োজনে পরিবর্তন করুন:
-
-- **যোগাযোগ ঠিকানা** — footer-এর "যোগাযোগ" সেকশনে মাদ্রাসার ঠিকানা, মোবাইল ও ইমেইল যোগ করুন।
-- **পরিসংখ্যান** — `.stats` সেকশনের সংখ্যাগুলো আপনার বাস্তব তথ্য অনুযায়ী আপডেট করুন।
-- **রঙ** — ফাইলের উপরে `:root` সেকশনে CSS ভেরিয়েবল পরিবর্তন করে রঙ পাল্টানো যাবে।
+- **যোগাযোগ ঠিকানা** — footer-এ মাদ্রাসার ঠিকানা, মোবাইল ও ইমেইল যোগ করুন।
+- **রঙ** — `index.html`-এ `:root` সেকশনে CSS ভেরিয়েবল পরিবর্তন করুন।
+- **PWA নাম** — `manifest.json`-এ `name` ও `short_name` পরিবর্তন করুন।
 
 ## প্রযুক্তি
 
-- HTML5, CSS3 (Grid + Flexbox), Vanilla JavaScript
-- Google Fonts: Hind Siliguri (বাংলা), Amiri (আরবি), Inter (English)
-- কোনো বাহ্যিক framework নেই — দ্রুত লোড হয়, GitHub Pages-এ বিনামূল্যে চলে।
+HTML5, CSS3, Vanilla JS · PWA (manifest + service worker + install prompt)
+Google Fonts: Hind Siliguri (বাংলা), Amiri (আরবি)
 
 ---
 
