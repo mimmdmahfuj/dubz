@@ -255,17 +255,6 @@
   .portal-icon svg { width: 32px; height: 32px; }
   .portal-card h3 { font-size: 1.3rem; font-weight: 700; color: var(--green-deep); margin-bottom: 4px; }
   .portal-card .ar-sub { font-family: 'Amiri', serif; color: var(--gold); font-size: 0.95rem; margin-bottom: 16px; }
-  .portal-tasks { list-style: none; margin-bottom: 22px; flex-grow: 1; }
-  .portal-tasks li {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    font-size: 0.92rem;
-    color: var(--ink-soft);
-    margin-bottom: 8px;
-    line-height: 1.5;
-  }
-  .portal-tasks li svg { width: 16px; height: 16px; color: var(--green-light); flex-shrink: 0; margin-top: 3px; }
   .portal-cta {
     display: inline-flex;
     align-items: center;
@@ -278,34 +267,11 @@
     background: var(--green-soft);
     transition: all 0.25s;
     align-self: flex-start;
+    margin-top: auto;
   }
   .portal-card:hover .portal-cta { background: var(--green); color: var(--white); }
   .portal-cta svg { width: 15px; height: 15px; transition: transform 0.25s; }
   .portal-card:hover .portal-cta svg { transform: translateX(4px); }
-  .note {
-    background: var(--white);
-    border-left: 4px solid var(--gold);
-    border-radius: 12px;
-    padding: 20px 24px;
-    max-width: 880px;
-    margin: 0 auto 8px;
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    box-shadow: var(--shadow-sm);
-  }
-  .note-icon {
-    width: 36px; height: 36px;
-    border-radius: 50%;
-    background: var(--gold-soft);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .note-icon svg { width: 20px; height: 20px; color: var(--gold); }
-  .note-text { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.6; }
-  .note-text strong { color: var(--green-deep); }
   footer { background: #073d29; color: rgba(255, 255, 255, 0.78); padding: 36px 20px 20px; margin-top: 48px; }
   .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 32px; max-width: 1180px; margin: 0 auto; }
   .foot-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
@@ -331,7 +297,6 @@
     .hero { padding: 36px 18px 40px; }
     .portals { padding: 48px 16px 40px; }
     .portal-card { padding: 28px 20px; }
-    .note { padding: 16px 18px; }
   }
 </style>
 </head>
@@ -391,11 +356,6 @@
       </div>
       <h3>কালেক্টর পোর্টাল</h3>
       <div class="ar-sub">بوابة المحصّل</div>
-      <ul class="portal-tasks">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>অনুদান গ্রহণ</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>কল দেওয়া</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>তথ্য অনুসন্ধান</li>
-      </ul>
       <span class="portal-cta">প্রবেশ করুন<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </a>
     <a href="https://script.google.com/macros/s/AKfycbxHdoWsgdnuPOSZuEmODxhL8MPs0x1LO24WlRjmUdQXngnmjq0QNaJZpvhxe-Lr_FMu/exec?p=admin" target="_blank" rel="noopener" class="portal-card">
@@ -408,11 +368,6 @@
       </div>
       <h3>অ্যাডমিন প্যানেল</h3>
       <div class="ar-sub">لوحة الإدارة</div>
-      <ul class="portal-tasks">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>অনুদান এন্ট্রি, এপ্রুভ ও এডিট</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>বাতিল ও সমন্বয়</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>প্রশাসনিক কার্যক্রম</li>
-      </ul>
       <span class="portal-cta">প্রবেশ করুন<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </a>
     <a href="https://script.google.com/macros/s/AKfycbxHdoWsgdnuPOSZuEmODxhL8MPs0x1LO24WlRjmUdQXngnmjq0QNaJZpvhxe-Lr_FMu/exec?p=donor" target="_blank" rel="noopener" class="portal-card">
@@ -425,26 +380,8 @@
       </div>
       <h3>দাতা প্যানেল</h3>
       <div class="ar-sub">بوابة المتبرعين</div>
-      <ul class="portal-tasks">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>নিজের অনুদান দেখুন</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>নিজের তথ্য দেখুন</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>রসিদ ও হিসাব</li>
-      </ul>
       <span class="portal-cta">প্রবেশ করুন<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </a>
-  </div>
-  <div style="margin-top:36px;">
-    <div class="note">
-      <div class="note-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M12 9v4M12 17h.01" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="note-text">
-        <strong>গুরুত্বপূর্ণ:</strong> অনুদান সরাসরি মাদ্রাসায় জমা দিতে হয়। অনলাইনে নিজে নিজে প্রদান করা যায় না। দায়িত্বশীল উস্তাদ বা কালেক্টরের মাধ্যমে জমা গ্রহণ করা হবে।
-      </div>
-    </div>
   </div>
 </section>
 <footer id="contact">
